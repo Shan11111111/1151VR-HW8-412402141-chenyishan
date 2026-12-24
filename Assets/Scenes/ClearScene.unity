@@ -589,7 +589,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u5154\u5154\u7D42\u65BC\u8D70\u51FA\u4E86\u5E7D\u6697\u7684\u6D1E\u7A9F\u3002\n\u62AC\u8D77\u982D\uFF0C\u6620\u5165\u773C\u7C3E\u7684\u662F\u4E00\u671B\u7121\u969B\u7684\u851A\u85CD\u5929\u7A7A\u3002\n\u539F\u4F86\uFF0C\u6D1E\u7A9F\u4E4B\u5916\u7684\u4E16\u754C\uFF0C\u7ADF\u662F\u5982\u6B64\u7F8E\u9E97\u3002"
+  m_text: "\u5154\u5154\u7D42\u65BC\u8D70\u51FA\u4E86\u5E7D\u6697\u7684\u6D1E\u7A9F\u3002\n\u62AC\u8D77\u982D\uFF0C\u6620\u5165\u773C\u7C3E\u7684\u662F\u4E00\u671B\u7121\u969B\u7684\u851A\u85CD\u5929\u7A7A\u3002\n\u539F\u4F86\uFF0C\u6D1E\u7A9F\u4E4B\u5916\u7684\u4E16\u754C\uFF0C\u7ADF\u662F\u5982\u6B64\u7F8E\u9E97\u3002\n\n(\u8F15\u89F8\u756B\u9762\uFF0C\u8FD4\u56DE\u5192\u96AA\u8D77\u9EDE)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f328995f66cb1f45bc5fae68fb97819, type: 2}
   m_sharedMaterial: {fileID: 3247386500586169012, guid: 8f328995f66cb1f45bc5fae68fb97819, type: 2}
@@ -753,7 +753,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 21117943}
         m_TargetAssemblyTypeName: ClearSceneController, Assembly-CSharp
-        m_MethodName: RestartGame
+        m_MethodName: ReturnToGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

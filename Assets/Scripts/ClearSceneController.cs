@@ -3,8 +3,9 @@ using UnityEngine.SceneManagement;
 
 public class ClearSceneController : MonoBehaviour
 {
-    public void RestartGame()
+    public void ReturnToGame()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("GameScene");
     }
 }
