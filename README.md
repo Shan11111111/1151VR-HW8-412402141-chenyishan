@@ -1,6 +1,7 @@
 # 1151VR-HW8-412402141-陳怡珊
 
 遊戲名稱：兔兔的洞穴冒險
+(備註:遊戲中使用的所有圖案均為作者原創手繪繪製，包含角色、背景、圖像素材；遊戲中使用之音樂與音效則出自Pixabay，網址:https://pixabay.com/)
 
 ## 1. 專案截圖
 <img width="1275" height="760" alt="image" src="https://github.com/user-attachments/assets/8e6aeadb-b73b-4089-b43f-2878c5fc8a23" />
